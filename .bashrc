@@ -22,6 +22,8 @@ unset -f prepend_path
 QT_QPA_PLATFORMTHEME=qt6ct
 RUSTUP_DIST_SERVER=https://mirrors.cernet.edu.cn/rustup
 TERMINAL=kitty
+# This env var is intended for internal Zed development. We use it here to prevent Zed from reading the system keyring since we don't use its online functionalities.
+ZED_IMPERSONATE=1
 
 # conditional env
 [[ -v DISPLAY ]] && EDITOR="zeditor -w" || EDITOR=vim
@@ -36,10 +38,7 @@ set +a
 source /usr/share/blesh/ble.sh --noattach
 
 set -Co pipefail
-shopt -s checkwinsize
-shopt -s expand_aliases
-
-bleopt history_share=yes
+shopt -s checkwinsize expand_aliases globstar nullglob
 
 PS1="\[$(tput setaf 6)\]\w\[$(tput setaf 2)\] \\$ \[$(tput sgr0)\]"
 HISTCONTROL=ignoreboth:erasedups

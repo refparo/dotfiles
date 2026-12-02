@@ -1,20 +1,22 @@
 {
-  "lastChangelogVersion": "1.5.0",
+  "lastChangelogVersion": "1.7.0",
   "theme": "dark",
   "defaultProvider": "deepseek",
   "defaultModel": "deepseek-v4-flash",
   "defaultThinkingLevel": "high",
+  "modelThinkingLevels": {
+    "opencode/gemini-4-argon": "medium",
+    "opencode-go/gemini-4-argon": "medium"
+  },
   "enabledModels": [
-    "deepseek/deepseek-flash",
-    "opencode-go/gemini-4-argon",
-    "opencode/claude-opus-5-5",
-    "opencode/gpt-6-astra"
+    "opencode-go/deepseek-v4.1-flash",
+    "zai-coding-cn/glm-5.3",
+    "opencode-go/gemini-4-argon"
   ],
   "steeringMode": "all",
   "transport": "auto",
   "enableInstallTelemetry": false,
   "extensions": [
-    "-builtin:codemode",
     "-builtin:llama.cpp",
     "-builtin:mcp",
     "-builtin:tool-search"

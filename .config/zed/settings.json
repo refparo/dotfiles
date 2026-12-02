@@ -1,14 +1,14 @@
 {
   "agent": {
-    "threads_sidebar": {
-      "position": "right"
-    },
     "button": false,
     "dock": "right",
-    "enabled": false
+    "enabled": false,
+    "threads_sidebar": {
+      "position": "right"
+    }
   },
   "auto_update": false,
-  "buffer_font_fallbacks": ["Source Han Sans SC", "Twemoji"],
+  "buffer_font_fallbacks": ["Source Han Sans SC", "Plangothic P1", "Plangothic P2", "Twemoji"],
   "buffer_font_family": "Fira Code",
   "buffer_font_features": {
     "ss08": true
@@ -27,6 +27,7 @@
   "debugger": {
     "dock": "right"
   },
+  "disable_ai": true,
   "edit_predictions": {
     "mode": "subtle"
   },
@@ -100,6 +101,11 @@
       ]
     },
     "Typst": {
+      "formatter": {
+        "language_server": {
+          "name": "tinymist"
+        }
+      },
       "soft_wrap": "bounded"
     },
     "YAML": {
@@ -107,16 +113,6 @@
     }
   },
   "lsp": {
-    "vscode-css-language-server": {
-      "settings": {
-        "css": {
-          "format": {
-            "newlineBetweenSelectors": false,
-            "wrapLineLength": 80
-          }
-        }
-      }
-    },
     "rust-analyzer": {
       "initialization_options": {
         "rustfmt": {
@@ -140,6 +136,7 @@
     "dock": "left"
   },
   "proxy": "http://localhost:1080",
+  "suggest_extensions": false,
   "tab_size": 2,
   "telemetry": {
     "diagnostics": true,
@@ -158,7 +155,13 @@
     "light": "Solarized Light",
     "dark": "Solarized Dark"
   },
-  "ui_font_fallbacks": ["Source Han Sans SC", ".SystemUIFont"],
+  "ui_font_fallbacks": [
+    "Source Han Sans SC",
+    "Plangothic P1",
+    "Plangothic P2",
+    "Twemoji",
+    ".SystemUIFont"
+  ],
   "ui_font_family": "Noto Sans",
   "wrap_guides": [80]
 }
