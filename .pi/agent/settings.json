@@ -1,18 +1,16 @@
 {
   "collapseChangelog": true,
-  "defaultProvider": "opencode-go",
-  "defaultModel": "gemini-4-argon",
+  "defaultProvider": "opencode",
+  "defaultModel": "gemini-4-carbon",
   "defaultThinkingLevel": "high",
   "defaultTools": [
-    "+codemode",
-    "+find",
-    "+grep",
-    "+ls"
+    "+codemode"
   ],
   "enabledModels": [
-    "opencode-go/deepseek-v4.1-flash",
+    "opencode/gemini-4-carbon",
+    "moonshotai-cn/kimi-k3.1-pro",
     "zai-coding-cn/glm-5.4",
-    "opencode-go/gemini-4-argon"
+    "opencode/deepseek-v4.1-flash"
   ],
   "extensions": [
     "-builtin:llama.cpp",
