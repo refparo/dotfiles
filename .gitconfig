@@ -15,7 +15,7 @@
   name = paro
   email = me@paro.one
 [http "https://github.com/"]
-  proxy = http://localhost:1080
+  proxy = http://localhost:10808
 [filter "lfs"]
   smudge = git-lfs smudge -- %f
   process = git-lfs filter-process

@@ -8,5 +8,6 @@
   - Bugs/missing features in 3rd party software.
   - Access blockers (e.g. bot checks, paywalls, region locks) when fetching web content.
 - Do not read or use the user's credentials (e.g. SSH keys, API tokens, passwords) without the user's explicit permission.
-- When researching how to use a library or program, prefer local documentation and man pages when available, then prefer documented behavior; don't dig into undocumented internals unless the user asks for it or the documentation is plainly incomplete.
-- A local SOCKS5/HTTP mixed proxy is available at `localhost:1080`. Use it when accessing GitHub, or other sites that may be slow or blocked from China. Prefer to use it as a SOCKS5 proxy when possible.
+- When researching how to use a library or program, prefer local documentation and man pages when available, and prefer documented behavior; don't dig into undocumented internals unless the user asks for it or the documentation is plainly incomplete.
+- Use these to run one-off scripts with dependencies: uvx, npx, `cargo +nightly -Zscript`.
+- A local SOCKS5/HTTP mixed proxy is available at `localhost:10808`. Use it when accessing GitHub or other sites that may be slow or blocked from China. Prefer to use it as a SOCKS5 proxy when possible.

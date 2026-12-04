@@ -135,7 +135,7 @@
     "auto_reveal_entries": false,
     "dock": "left"
   },
-  "proxy": "http://localhost:1080",
+  "proxy": "http://localhost:10808",
   "suggest_extensions": false,
   "tab_size": 2,
   "telemetry": {

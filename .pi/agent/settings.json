@@ -1,25 +1,31 @@
 {
-  "lastChangelogVersion": "1.7.0",
-  "theme": "dark",
-  "defaultProvider": "deepseek",
-  "defaultModel": "deepseek-v4-flash",
+  "collapseChangelog": true,
+  "defaultProvider": "opencode-go",
+  "defaultModel": "gemini-4-argon",
   "defaultThinkingLevel": "high",
-  "modelThinkingLevels": {
-    "opencode/gemini-4-argon": "medium",
-    "opencode-go/gemini-4-argon": "medium"
-  },
+  "defaultTools": [
+    "+codemode",
+    "+find",
+    "+grep",
+    "+ls"
+  ],
   "enabledModels": [
     "opencode-go/deepseek-v4.1-flash",
-    "zai-coding-cn/glm-5.3",
+    "zai-coding-cn/glm-5.4",
     "opencode-go/gemini-4-argon"
   ],
-  "steeringMode": "all",
-  "transport": "auto",
-  "enableInstallTelemetry": false,
   "extensions": [
     "-builtin:llama.cpp",
     "-builtin:mcp",
     "-builtin:tool-search"
   ],
+  "lastChangelogVersion": "1.8.0",
+  "modelThinkingLevels": {
+    "opencode/gemini-4-argon": "medium",
+    "opencode-go/gemini-4-argon": "medium"
+  },
+  "steeringMode": "all",
+  "theme": "dark",
+  "transport": "auto",
   "tuiMode": "regular"
 }
