@@ -2,6 +2,8 @@
 
 bleopt history_share=yes
 
+ble-bind -c C-b bg
+
 ble_snippets=(
   'xdg-open $(find . -type f | shuf -n1)'
   'paru -Sc --noconfirm'
