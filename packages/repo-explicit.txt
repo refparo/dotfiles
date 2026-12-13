@@ -121,6 +121,7 @@ wild
 wireplumber
 wl-clipboard
 xclip
+yt-dlp
 zed
 zip
 zram-generator

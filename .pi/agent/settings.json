@@ -1,15 +1,16 @@
 {
   "collapseChangelog": true,
   "defaultProvider": "opencode",
-  "defaultModel": "gemini-4-carbon",
-  "defaultThinkingLevel": "high",
+  "defaultModel": "gemini-4-argon",
+  "defaultThinkingLevel": "medium",
   "defaultTools": [
     "+codemode"
   ],
   "enabledModels": [
-    "opencode/gemini-4-carbon",
+    "opencode/gemini-4-argon",
     "moonshotai-cn/kimi-k3.1-pro",
     "zai-coding-cn/glm-5.4",
+    "opencode/gemini-4-hydrogen",
     "opencode/deepseek-v4.1-flash"
   ],
   "extensions": [
@@ -17,7 +18,8 @@
     "-builtin:mcp",
     "-builtin:tool-search"
   ],
-  "lastChangelogVersion": "1.8.0",
+  "hideThinkingBlock": false,
+  "lastChangelogVersion": "1.10.0",
   "modelThinkingLevels": {
     "opencode/gemini-4-argon": "medium",
     "opencode-go/gemini-4-argon": "medium"

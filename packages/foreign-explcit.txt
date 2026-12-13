@@ -8,3 +8,4 @@ otf-baskervillef
 passkeyd
 ttf-zhuque-fangsong-bin
 uudeck
+xq-bin

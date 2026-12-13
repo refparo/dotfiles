@@ -9,8 +9,13 @@ libmad
 libportal-qt6
 lsp-plugins-lv2
 opusfile
+perl-locale-gettext
 pipewire-alsa
+python-brotli
+python-brotlicffi
+python-curl_cffi
 python-prettytable
+python-websockets
 qt5-wayland
 rocm-smi-lib
 rtkit
