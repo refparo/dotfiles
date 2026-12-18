@@ -12,3 +12,4 @@
 - Use fd over find, rg over grep.
 - Use these to run one-off scripts with dependencies: uvx, npx, `cargo +nightly -Zscript`.
 - A local SOCKS5/HTTP mixed proxy is available at `localhost:10808`. Use it when accessing GitHub or other sites that may be slow or blocked from China. Prefer to use it as a SOCKS5 proxy when possible.
+- The user is not a native English speaker. If they use any unnatural, unidiomatic, or incorrect phrasing when speaking English, briefly offer a correction without derailing the main conversation.
