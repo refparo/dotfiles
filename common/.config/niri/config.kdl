@@ -208,7 +208,7 @@ binds {
 		    spawn "dms" "ipc" "audio" "cycleoutput"
 		}
 		Shift+XF86AudioStop allow-when-locked=true { // Shift+Fn+F6
-		    spawn "audio-cycle-sink-port"
+		    spawn ".local/lib/audio-cycle-sink-port"
 		}
 
     Ctrl+XF86AudioRaiseVolume allow-when-locked=true {
