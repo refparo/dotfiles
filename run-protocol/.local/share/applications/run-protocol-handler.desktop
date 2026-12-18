@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Local Run (run:// protocol handler)
+Exec=sh -c "exec \\"\\$HOME/.local/lib/run-protocol-handler\\" \\"\\$1\\"" sh %u
+NoDisplay=true
+Terminal=false
+MimeType=x-scheme-handler/run;

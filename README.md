@@ -3,5 +3,5 @@
 ## Install
 
 ```bash
-cp -asf $PWD/common/.* ~
+cp -asf $PWD/{common,run-protocol}/.* ~
 ```
