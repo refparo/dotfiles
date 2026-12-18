@@ -26,7 +26,7 @@ ZED_IMPERSONATE=1
 
 # conditional env
 [[ -v DISPLAY ]] && EDITOR="zeditor -w" || EDITOR=vim
-[[ $- == *i* && $TERM != linux ]] && { LANG=zh_CN.UTF-8; LANGUAGE=zh_CN:zh:en_US:en; }
+[[ $- == *i* && $TERM != linux && $OSTYPE != *android* ]] && { LANG=zh_CN.UTF-8; LANGUAGE=zh_CN:zh:en_US:en; }
 
 set +a
 
