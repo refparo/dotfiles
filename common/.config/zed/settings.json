@@ -8,7 +8,7 @@
     }
   },
   "auto_update": false,
-  "buffer_font_fallbacks": ["Source Han Sans SC VF", "Plangothic P1", "Plangothic P2", "Twemoji"],
+  "buffer_font_fallbacks": ["Source Han Sans SC", "Plangothic P1", "Plangothic P2", "Twemoji"],
   "buffer_font_family": "Fira Code",
   "buffer_font_features": {
     "ss08": true
@@ -156,7 +156,7 @@
     "dark": "Solarized Dark"
   },
   "ui_font_fallbacks": [
-    "Source Han Sans SC VF",
+    "Source Han Sans SC",
     "Plangothic P1",
     "Plangothic P2",
     "Twemoji",
